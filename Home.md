@@ -16,4 +16,4 @@ https://github.com/angular/components/blob/master/src/google-maps/google-map/goo
 Logo Source:
 https://www.subpng.com/free-png/chart.html
 
-![Coronavirus dashboard initially looks like this](![image](https://user-images.githubusercontent.com/22191379/91199104-fe0d8700-e72f-11ea-901f-645fd382a541.png))
+![The coronavirus dashboard initially looks like this](https://user-images.githubusercontent.com/22191379/91199104-fe0d8700-e72f-11ea-901f-645fd382a541.png)
